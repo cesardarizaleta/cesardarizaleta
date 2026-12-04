@@ -1,0 +1,42 @@
+name: Update arcade commit score
+
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/update_commit_score.py'
+      - '.github/workflows/arcade-commit-score.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arcade-commit-score
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Fetch the public commit count
+        env:
+          ARCADE_GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_commit_score.py
+      - name: Publish only when the score changes
+        run: |
+          git add -- assets/06-commit-score.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update arcade commit score'
+          git pull --rebase origin main
+          git push origin HEAD:main
