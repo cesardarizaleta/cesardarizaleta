@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="139" viewBox="0 0 900 139" role="img" aria-labelledby="title desc">
-  <title id="title">143 public commits in 2026</title>
+  <title id="title">144 public commits in 2026</title>
   <desc id="desc">Commits by cesardarizaleta indexed by GitHub on default branches in public repositories.</desc>
   <defs>
     <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse">
@@ -14,8 +14,8 @@
     <text x="121" y="40" fill="#67ecff" font-size="17" letter-spacing="2">COMMIT SCORE / 2026</text>
     <text x="121" y="79" fill="#fff2ff" font-size="24">PUBLIC COMMITS</text>
     <text x="121" y="107" fill="#cdb9e8" font-size="17">GITHUB · DEFAULT BRANCHES</text>
-    <text x="867" y="69" text-anchor="end" fill="#9e267f" font-size="62">143</text>
-    <text x="862" y="64" text-anchor="end" fill="#cdff48" font-size="62">143</text>
+    <text x="867" y="69" text-anchor="end" fill="#9e267f" font-size="62">144</text>
+    <text x="862" y="64" text-anchor="end" fill="#cdff48" font-size="62">144</text>
     <text x="864" y="100" text-anchor="end" fill="#ff59ca" font-size="14" letter-spacing="1">GITHUB SEARCH SCORE</text>
   </g>
   <path d="M861 114h-10m-8 0h-10m-8 0h-10m-8 0h-10" stroke="#67ecff" stroke-width="3"/>
